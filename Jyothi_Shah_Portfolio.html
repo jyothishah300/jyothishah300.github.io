@@ -1,0 +1,1161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jyothi Shah - Strategy &amp; Business Development</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --dark:    #0b1d11;
+      --bottle:  #1b4332;
+      --gmid:    #2d6a4f;
+      --green:   #40916c;
+      --glight:  #52b788;
+      --gpale:   #d8f3dc;
+      --bg:      #f6f9f7;
+      --bgalt:   #eef5f1;
+      --white:   #ffffff;
+      --border:  #c8e0d2;
+      --text:    #1a2e1e;
+      --tmid:    #3d5c45;
+      --tmute:   #587a65;
+      --gold:    #d4a520;
+      --goldf:   #f0cc55;
+      --sh:      0 1px 4px rgba(11,29,17,.07), 0 4px 16px rgba(11,29,17,.06);
+      --shmd:    0 6px 28px rgba(11,29,17,.12);
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--text); font-size: 17px; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+
+    /* NAV */
+    nav { position: fixed; top:0; left:0; right:0; z-index:200; background:rgba(255,255,255,.98); backdrop-filter:blur(16px); border-bottom:1px solid rgba(208,230,217,.6); height:58px; display:flex; align-items:center; justify-content:space-between; padding:0 2.5rem; }
+    .nav-brand { display:flex; align-items:center; gap:10px; text-decoration:none; }
+    .nav-mono { width:30px; height:30px; border-radius:7px; background:var(--bottle); color:#fff; font-size:.78rem; font-weight:700; display:flex; align-items:center; justify-content:center; }
+    .nav-name { font-size:.9rem; font-weight:600; color:var(--dark); letter-spacing:.02em; }
+    .nav-links { display:flex; gap:1.8rem; list-style:none; }
+    .nav-links a { font-size:.82rem; font-weight:500; color:var(--tmute); text-decoration:none; transition:color .2s; }
+    .nav-links a:hover { color:var(--bottle); }
+    .nav-cta { font-size:.82rem; font-weight:600; color:#fff; background:var(--bottle); padding:6px 16px; border-radius:6px; text-decoration:none; transition:background .2s; }
+    .nav-cta:hover { background:var(--gmid); }
+    @media(max-width:800px){ .nav-links{display:none;} }
+
+    /* SHARED */
+    main { padding-top:56px; }
+    .wrap { max-width:1100px; margin:0 auto; padding:0 2rem; }
+    section { padding:76px 0; }
+    .lbl { font-size:.72rem; font-weight:600; letter-spacing:.15em; text-transform:uppercase; color:var(--green); display:block; margin-bottom:10px; font-family:'DM Sans',sans-serif; }
+    .lbl.lt { color:var(--glight); }
+    .lbl.gd { color:var(--gold); }
+    h2.st { font-family:'Cormorant Garamond',serif; font-size:clamp(2rem,3.5vw,2.9rem); font-weight:600; color:var(--dark); line-height:1.15; margin-bottom:10px; letter-spacing:-.01em; }
+    h2.st.lt { color:#fff; }
+    .sub { font-size:.95rem; color:var(--tmute); max-width:580px; line-height:1.7; margin-bottom:44px; }
+    .sub.lt { color:rgba(255,255,255,.6); }
+    .rule { width:40px; height:3px; background:var(--gold); border-radius:2px; margin-bottom:44px; }
+
+    /* ══ 01 HERO ══ */
+    #hero { padding:0; }
+    .hero-bg { background:linear-gradient(135deg,#060f09 0%,#0f2518 40%,#1b4332 75%,#163a29 100%); padding:100px 2rem 72px; position:relative; overflow:hidden; }
+    .hero-bg::before { content:''; position:absolute; inset:0; background:radial-gradient(ellipse 60% 80% at 75% 50%,rgba(64,145,108,.2) 0%,transparent 65%),radial-gradient(ellipse 40% 50% at 10% 80%,rgba(201,160,39,.07) 0%,transparent 60%); pointer-events:none; }
+    .hero-in { max-width:1100px; margin:0 auto; display:grid; grid-template-columns:1fr 250px; gap:48px; align-items:center; position:relative; z-index:1; }
+    .pill { display:inline-flex; align-items:center; gap:8px; background:rgba(201,160,39,.14); border:1px solid rgba(201,160,39,.28); border-radius:100px; padding:4px 14px 4px 8px; margin-bottom:22px; }
+    .pill-dot { width:6px; height:6px; border-radius:50%; background:var(--gold); }
+    .pill span { font-size:.68rem; font-weight:500; letter-spacing:.13em; text-transform:uppercase; color:var(--goldf); font-family:'DM Sans',sans-serif; }
+    .hero-h { font-family:'Cormorant Garamond',serif; font-size:clamp(2.6rem,5.5vw,4.2rem); font-weight:600; color:#fff; line-height:1.05; margin-bottom:18px; letter-spacing:-.01em; }
+    .hero-h em { font-style:italic; color:var(--glight); }
+    .hero-desc { font-size:1.05rem; color:rgba(255,255,255,.65); margin-bottom:28px; max-width:520px; line-height:1.7; font-weight:300; }
+    .hero-tags { display:flex; flex-wrap:wrap; gap:7px; margin-bottom:32px; }
+    .htag { font-size:.71rem; font-weight:500; background:rgba(255,255,255,.07); color:rgba(255,255,255,.75); border:1px solid rgba(255,255,255,.11); border-radius:4px; padding:4px 11px; }
+    .hero-meta { display:flex; flex-wrap:wrap; gap:20px; }
+    .hmeta { display:flex; align-items:center; gap:6px; font-size:.78rem; color:rgba(255,255,255,.45); }
+    .hmeta svg { color:var(--glight); flex-shrink:0; }
+    .hero-photo { width:190px; height:230px; border-radius:14px; border:2px solid rgba(255,255,255,.11); background:rgba(255,255,255,.06); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; color:rgba(255,255,255,.28); font-size:.73rem; text-align:center; padding:18px; position:relative; overflow:hidden; }
+    .hero-photo::after { content:none; }
+    @media(max-width:720px){ .hero-in{grid-template-columns:1fr;} .hero-photo{display:none;} }
+
+    /* strip */
+    .strip { background:var(--bottle); }
+    .strip-in { max-width:1100px; margin:0 auto; padding:0 2rem; display:grid; grid-template-columns:repeat(4,1fr); }
+    .sc { padding:24px 16px; text-align:center; border-right:1px solid rgba(255,255,255,.1); }
+    .sc:last-child { border-right:none; }
+    .sc-num { font-size:1.8rem; font-weight:700; color:#fff; line-height:1; margin-bottom:4px; letter-spacing:-.02em; }
+    .sc-num b { color:var(--gold); }
+    .sc-txt { font-size:.72rem; color:rgba(255,255,255,.48); line-height:1.4; }
+    @media(max-width:640px){ .strip-in{grid-template-columns:repeat(2,1fr);} .sc:nth-child(2){border-right:none;} }
+
+    /* ══ 02 WHY JYOTHI ══ */
+    #why { background:var(--white); }
+    .why-top { display:grid; grid-template-columns:1fr 1fr; gap:60px; margin-bottom:44px; align-items:start; }
+    .why-qs { font-family:'Cormorant Garamond',serif; font-size:clamp(1.2rem,2vw,1.6rem); font-weight:600; color:var(--dark); line-height:1.45; }
+    .why-qs em { font-style:italic; color:var(--gmid); }
+    .why-body { font-size:.9rem; color:var(--tmid); line-height:1.8; }
+    .why-body p { margin-bottom:14px; }
+    .why-body p:last-child { margin-bottom:0; }
+    .why-target { display:inline-flex; align-items:center; gap:8px; margin-top:10px; padding:9px 16px; background:rgba(27,67,50,.07); border:1px solid rgba(27,67,50,.18); border-radius:8px; font-size:.83rem; color:var(--bottle); font-weight:500; }
+    .why-target svg { flex-shrink:0; }
+    .why-pillars { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .wp { background:var(--bg); border:1px solid var(--border); border-radius:12px; padding:24px 20px; }
+    .wp-icon { width:38px; height:38px; border-radius:9px; background:var(--bottle); display:flex; align-items:center; justify-content:center; margin-bottom:14px; }
+    .wp-icon svg { color:rgba(255,255,255,.85); }
+    .wp-val { font-size:1.5rem; font-weight:700; color:var(--dark); line-height:1; margin-bottom:4px; }
+    .wp-val b { color:var(--gold); }
+    .wp-title { font-size:.82rem; font-weight:600; color:var(--dark); margin-bottom:4px; }
+    .wp-desc { font-size:.78rem; color:var(--tmute); line-height:1.5; }
+    @media(max-width:760px){ .why-top{grid-template-columns:1fr;} .why-pillars{grid-template-columns:1fr;} }
+
+    /* ══ 03 CAREER ══ */
+    #career { background:var(--bgalt); }
+    .tl { position:relative; padding-left:28px; }
+    .tl::before { content:''; position:absolute; left:7px; top:6px; bottom:6px; width:2px; background:var(--border); }
+    .tl-item { position:relative; margin-bottom:40px; }
+    .tl-item:last-child { margin-bottom:0; }
+    .tl-dot { position:absolute; left:-28px; top:5px; width:14px; height:14px; border-radius:50%; border:2px solid var(--green); background:var(--bgalt); }
+    .tl-dot.on { background:var(--bottle); border-color:var(--bottle); box-shadow:0 0 0 4px rgba(27,67,50,.12); }
+    .tl-per { font-size:.73rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--green); margin-bottom:4px; }
+    .tl-role { font-size:1.05rem; font-weight:700; color:var(--dark); margin-bottom:2px; }
+    .tl-org { font-size:.88rem; color:var(--tmute); margin-bottom:14px; }
+    .tl-org strong { color:var(--tmid); }
+    .tl-card { background:var(--white); border:1px solid var(--border); border-radius:12px; padding:20px 24px; box-shadow:var(--sh); }
+
+    /* career metrics row */
+    .cm-row { display:flex; gap:12px; flex-wrap:wrap; margin-bottom:16px; }
+    .cm { background:var(--bgalt); border:1px solid var(--border); border-radius:8px; padding:10px 16px; }
+    .cm-v { font-size:1.1rem; font-weight:700; color:var(--bottle); line-height:1; }
+    .cm-v b { color:var(--gold); }
+    .cm-l { font-size:.68rem; color:var(--tmute); margin-top:2px; }
+
+    /* career bullets */
+    .tl-pts { list-style:none; display:flex; flex-direction:column; gap:7px; }
+    .tl-pts li { font-size:.9rem; color:var(--text); padding-left:14px; position:relative; line-height:1.55; }
+    .tl-pts li::before { content:''; position:absolute; left:0; top:8px; width:4px; height:4px; border-radius:50%; background:var(--green); }
+    .tl-pts li strong { color:var(--dark); font-weight:600; }
+    .tl-bgs { display:flex; flex-wrap:wrap; gap:6px; margin-top:14px; }
+    .tbg { font-size:.66rem; font-weight:600; background:var(--bgalt); border:1px solid var(--border); color:var(--tmid); border-radius:4px; padding:2px 9px; }
+
+    /* ══ 04 IMPACT ══ */
+    #impact { background:var(--bottle); padding:76px 0; }
+    .ig { display:grid; grid-template-columns:repeat(4,1fr); gap:2px; background:rgba(255,255,255,.07); border-radius:14px; overflow:hidden; border:1px solid rgba(255,255,255,.1); }
+    .ic { background:rgba(11,29,17,.3); padding:32px 20px; text-align:center; transition:background .2s; }
+    .ic:hover { background:rgba(11,29,17,.5); }
+    .ic-num { font-size:2.2rem; font-weight:700; color:#fff; line-height:1; margin-bottom:8px; }
+    .ic-num b { color:var(--gold); }
+    .ic-lbl { font-size:.82rem; color:rgba(255,255,255,.48); line-height:1.45; }
+    @media(max-width:840px){ .ig{grid-template-columns:repeat(2,1fr);} }
+
+    /* ══ 05 PRIVATE LABEL ══ */
+    #pl { background:var(--white); }
+    .pl-hero { display:grid; grid-template-columns:1fr 1fr; gap:48px; margin-bottom:44px; align-items:center; }
+    .pl-qs { font-family:'Cormorant Garamond',serif; font-size:clamp(1.2rem,2vw,1.5rem); font-weight:600; color:var(--dark); line-height:1.5; margin-bottom:16px; }
+    .pl-qs em { font-style:italic; color:var(--gmid); }
+    .pl-desc { font-size:.88rem; color:var(--tmid); line-height:1.75; }
+    .pl-nums { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+    .pn { background:var(--bgalt); border:1px solid var(--border); border-radius:10px; padding:18px 16px; }
+    .pn-v { font-size:1.6rem; font-weight:700; color:var(--bottle); line-height:1; }
+    .pn-v b { color:var(--gold); }
+    .pn-l { font-size:.75rem; color:var(--tmute); margin-top:4px; line-height:1.4; }
+
+    /* lifecycle */
+    .lc-wrap { background:var(--dark); border-radius:14px; padding:36px 32px; margin-bottom:36px; }
+    .lc-title { font-size:.68rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--gold); margin-bottom:28px; }
+    .lc-steps { display:flex; align-items:flex-start; gap:0; position:relative; }
+    .lc-steps::before { content:''; position:absolute; top:20px; left:24px; right:24px; height:1px; background:rgba(255,255,255,.1); z-index:0; }
+    .lcs { display:flex; flex-direction:column; align-items:center; text-align:center; flex:1; position:relative; z-index:1; padding:0 4px; }
+    .lcs-dot { width:40px; height:40px; border-radius:50%; background:var(--bottle); border:1.5px solid rgba(255,255,255,.15); display:flex; align-items:center; justify-content:center; margin-bottom:12px; font-size:.72rem; font-weight:700; color:var(--glight); }
+    .lcs.hl .lcs-dot { border-color:var(--gold); color:var(--gold); }
+    .lcs-l { font-size:.82rem; font-weight:500; color:rgba(255,255,255,.65); line-height:1.45; }
+    @media(max-width:640px){
+      .lc-steps { flex-wrap:wrap; gap:16px; }
+      .lc-steps::before { display:none; }
+      .lcs { width:calc(33% - 8px); }
+      .pl-hero { grid-template-columns:1fr; }
+    }
+
+    /* pl caps */
+    .pl-caps { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .plc { background:var(--bg); border:1px solid var(--border); border-radius:11px; padding:22px 20px; }
+    .plc-tag { font-size:.65rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--green); margin-bottom:8px; display:block; }
+    .plc-icon { width:34px; height:34px; border-radius:8px; background:rgba(27,67,50,.1); display:flex; align-items:center; justify-content:center; margin-bottom:10px; }
+    .plc-icon svg { color:var(--bottle); }
+    .plc h4 { font-size:.88rem; font-weight:600; color:var(--dark); margin-bottom:5px; }
+    .plc p { font-size:.79rem; color:var(--tmute); line-height:1.55; }
+    @media(max-width:700px){ .pl-caps{grid-template-columns:1fr;} .pl-nums{grid-template-columns:1fr;} }
+
+    /* ══ 06 APPROACH ══ */
+    #approach { background:var(--bgalt); }
+    .flow-wrap { background:var(--white); border:1px solid var(--border); border-radius:14px; padding:40px 36px; box-shadow:var(--sh); }
+    .flow-steps { display:grid; grid-template-columns:repeat(4,1fr); gap:0; position:relative; }
+    .flow-steps::before { content:''; position:absolute; top:24px; left:40px; right:40px; height:2px; background:linear-gradient(90deg,var(--bottle),var(--green)); z-index:0; }
+    .fs { display:flex; flex-direction:column; align-items:center; text-align:center; padding:0 8px; position:relative; z-index:1; }
+    .fs-circle { width:48px; height:48px; border-radius:50%; background:var(--bottle); color:#fff; font-size:.85rem; font-weight:700; display:flex; align-items:center; justify-content:center; margin-bottom:16px; border:3px solid var(--bgalt); }
+    .fs h4 { font-size:.82rem; font-weight:700; color:var(--dark); margin-bottom:6px; line-height:1.3; }
+    .fs p { font-size:.74rem; color:var(--tmute); line-height:1.5; }
+    .flow-quote { margin-top:32px; padding-top:24px; border-top:1px solid var(--border); }
+    .flow-quote blockquote { font-family:'Cormorant Garamond',serif; font-size:1rem; font-style:italic; color:var(--dark); padding-left:18px; border-left:3px solid var(--gold); line-height:1.6; }
+    @media(max-width:680px){
+      .flow-steps { grid-template-columns:repeat(2,1fr); gap:20px; }
+      .flow-steps::before { display:none; }
+    }
+
+    /* ══ 07 CASES ══ */
+    #cases { background:var(--white); }
+    .cg { display:grid; grid-template-columns:repeat(2,1fr); gap:22px; }
+    .cv { border:1px solid var(--border); border-radius:14px; overflow:hidden; box-shadow:var(--sh); transition:box-shadow .25s, transform .25s; }
+    .cv:hover { box-shadow:var(--shmd); transform:translateY(-2px); }
+    .cv-hd { padding:22px 24px 18px; background:linear-gradient(135deg,var(--dark),var(--bottle)); position:relative; overflow:hidden; }
+    .cv-hd::after { content:''; position:absolute; bottom:0; left:0; right:0; height:2px; background:linear-gradient(90deg,var(--gold),transparent); }
+    .cv-tag { font-size:.65rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--gold); display:block; margin-bottom:6px; }
+    .cv-hd h3 { font-size:.95rem; font-weight:600; color:#fff; line-height:1.35; }
+    .cv-body { padding:20px 24px; }
+    .cv-body p { font-size:.82rem; color:var(--tmute); line-height:1.6; margin-bottom:16px; }
+    .cv-res { display:flex; gap:16px; flex-wrap:wrap; padding-top:14px; border-top:1px solid var(--border); }
+    .cr { display:flex; flex-direction:column; }
+    .cr-v { font-size:1.1rem; font-weight:700; color:var(--bottle); line-height:1; }
+    .cr-v b { color:var(--gold); }
+    .cr-d { font-size:.68rem; color:var(--tmute); margin-top:2px; }
+    @media(max-width:700px){ .cg{grid-template-columns:1fr;} }
+
+    /* ══ 08 HOW I WORK ══ */
+    #how { background:var(--bgalt); }
+    .hw { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .hwc { background:var(--white); border:1px solid var(--border); border-radius:12px; padding:24px 20px; box-shadow:var(--sh); }
+    .hwc-n { font-size:.65rem; font-weight:700; letter-spacing:.1em; color:var(--green); text-transform:uppercase; margin-bottom:12px; }
+    .hwc-ico { width:36px; height:36px; border-radius:8px; background:rgba(27,67,50,.09); display:flex; align-items:center; justify-content:center; margin-bottom:12px; }
+    .hwc-ico svg { color:var(--bottle); }
+    .hwc h3 { font-size:.88rem; font-weight:700; color:var(--dark); margin-bottom:5px; line-height:1.3; }
+    .hwc p { font-size:.78rem; color:var(--tmute); line-height:1.55; }
+    @media(max-width:740px){ .hw{grid-template-columns:1fr;} }
+
+    /* ══ 09 SKILLS ══ */
+    #skills { background:var(--white); }
+    .sk-layout { display:grid; grid-template-columns:1.1fr 1fr; gap:52px; }
+    .sk-grp { margin-bottom:28px; }
+    .sk-grp:last-child { margin-bottom:0; }
+    .sk-lbl { font-size:.67rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--green); margin-bottom:14px; padding-bottom:8px; border-bottom:1px solid var(--border); }
+    .sk-r { margin-bottom:11px; }
+    .sk-name { font-size:.8rem; font-weight:500; color:var(--text); margin-bottom:5px; }
+    .sk-bar { height:4px; background:var(--bgalt); border-radius:2px; overflow:hidden; }
+    .sk-fill { height:100%; border-radius:2px; background:linear-gradient(90deg,var(--bottle),var(--green)); }
+    .tg-cloud { display:flex; flex-wrap:wrap; gap:7px; }
+    .tg { font-size:.74rem; font-weight:500; background:var(--bgalt); border:1px solid var(--border); color:var(--tmid); border-radius:5px; padding:4px 11px; }
+    .tg.g { background:rgba(27,67,50,.08); border-color:rgba(27,67,50,.18); color:var(--bottle); }
+    @media(max-width:720px){ .sk-layout{grid-template-columns:1fr;} }
+
+    /* ══ 10 REC ══ */
+    #rec { background:var(--bottle); padding:76px 0; }
+    .rec-card { max-width:820px; margin:0 auto; background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.1); border-radius:16px; padding:44px 48px; position:relative; display:flex; flex-direction:column; }
+    .rec-card::before { content:''; position:absolute; top:0; left:0; right:0; height:2px; background:linear-gradient(90deg,var(--gold),transparent); border-radius:16px 16px 0 0; }
+    .rec-q { font-family:'Cormorant Garamond',serif; font-size:5rem; line-height:.6; color:var(--gold); opacity:.3; display:block; margin-bottom:14px; }
+    .rec-txt { font-size:1rem; color:rgba(255,255,255,.78); line-height:1.82; font-style:italic; margin-bottom:30px; }
+    .rec-auth { display:flex; align-items:center; gap:16px; margin-top:auto; }
+    .rec-av { width:46px; height:46px; border-radius:50%; background:var(--gold); color:var(--dark); font-size:.95rem; font-weight:800; display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+    .rec-nm { font-size:.9rem; font-weight:600; color:#fff; }
+    .rec-rl { font-size:.77rem; color:rgba(255,255,255,.48); margin-top:2px; }
+    .rec-dt { font-size:.7rem; color:var(--gold); margin-top:3px; }
+    @media(max-width:900px){ #rec .wrap > div[style*="grid-template-columns:repeat(3"]{grid-template-columns:1fr!important;} }
+    @media(max-width:640px){ .rec-card{padding:30px 24px;} }
+
+    /* ══ 11 CONTACT ══ */
+    #contact { background:var(--dark); padding:76px 0; }
+    .ct-in { display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:start; }
+    .ct-h { font-family:'Cormorant Garamond',serif; font-size:clamp(1.6rem,3vw,2.3rem); font-weight:700; color:#fff; line-height:1.2; margin-bottom:16px; }
+    .ct-h em { font-style:italic; color:var(--glight); }
+    .ct-b { font-size:.88rem; color:rgba(255,255,255,.5); line-height:1.8; margin-bottom:20px; }
+    .ct-note { font-size:.74rem; color:rgba(255,255,255,.28); border-top:1px solid rgba(255,255,255,.07); padding-top:16px; }
+    .ct-links { display:flex; flex-direction:column; gap:10px; }
+    .ct-link { display:flex; align-items:center; gap:14px; padding:16px 18px; background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.08); border-radius:9px; text-decoration:none; transition:background .2s, border-color .2s; }
+    .ct-link:hover { background:rgba(255,255,255,.08); border-color:rgba(201,160,39,.3); }
+    .ct-ico { width:36px; height:36px; border-radius:7px; background:rgba(27,67,50,.5); display:flex; align-items:center; justify-content:center; flex-shrink:0; }
+    .ct-ico svg { color:var(--glight); }
+    .cl-info { display:flex; flex-direction:column; }
+    .cl-lbl { font-size:.65rem; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:rgba(255,255,255,.3); margin-bottom:1px; }
+    .cl-val { font-size:.88rem; font-weight:500; color:rgba(255,255,255,.85); }
+    @media(max-width:700px){ .ct-in{grid-template-columns:1fr; gap:40px;} }
+
+    footer { background:var(--dark); border-top:1px solid rgba(255,255,255,.06); text-align:center; padding:20px 2rem; font-size:.72rem; color:rgba(255,255,255,.22); }
+    footer span { margin:0 6px; color:rgba(255,255,255,.1); }
+
+    /* ══ MOBILE OVERRIDES ══ */
+    @media(max-width:720px){ #about [style*="grid-template-columns:1fr 340px"]{grid-template-columns:1fr !important;} }
+    @media(max-width:680px){
+      /* Expertise metrics: 2x2 */
+      .expertise-metrics { grid-template-columns:repeat(2,1fr) !important; }
+
+      /* Case study before/after: stack vertically */
+      [style*="grid-template-columns:1fr 40px 1fr"] {
+        grid-template-columns:1fr !important;
+      }
+      /* Hide arrow columns on mobile */
+      [style*="grid-template-columns:1fr 40px 1fr"] > div:nth-child(2) { display:none !important; }
+
+      /* Impact tiles: 2x2 */
+      [style*="grid-template-columns:repeat(4,1fr)"] { grid-template-columns:repeat(2,1fr) !important; }
+
+      /* Step flows: 2 columns */
+      [style*="grid-template-columns:repeat(3,1fr)"][style*="position:relative"],
+      [style*="grid-template-columns:repeat(4,1fr)"][style*="position:relative"] {
+        grid-template-columns:repeat(2,1fr) !important;
+      }
+      /* Hide connector lines on mobile */
+      [style*="position:absolute"][style*="height:2px"] { display:none !important; }
+
+      /* Risk chain: 2 columns */
+      [style*="grid-template-columns:1fr 24px 1fr 24px 1fr 24px 1fr"] {
+        grid-template-columns:repeat(2,1fr) !important;
+      }
+      [style*="grid-template-columns:1fr 24px 1fr 24px 1fr 24px 1fr"] > div:nth-child(even) { display:none !important; }
+
+      /* Phase timeline: 2 columns */
+      [style*="grid-template-columns:repeat(5,1fr)"] { grid-template-columns:repeat(2,1fr) !important; }
+
+      /* Rec cards: single column */
+      #rec [style*="grid-template-columns:repeat(3,1fr)"] { grid-template-columns:1fr !important; }
+
+      /* Case study padding */
+      [style*="padding:28px 32px"],
+      [style*="padding:24px 32px"] {
+        padding:18px 16px !important;
+      }
+
+      /* Step flow connector hide */
+      .flow-steps::before { display:none; }
+    }
+
+    /* ══ VISUAL REFINEMENTS ══ */
+
+    /* Smoother body text rendering */
+    body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; }
+
+    /* Refined rule accent */
+    .rule { width:36px; height:2px; background:linear-gradient(90deg,var(--gold),rgba(201,160,39,.2)); border-radius:2px; margin-bottom:44px; }
+
+    /* Subtler, warmer section backgrounds */
+    #about { background:var(--white); }
+
+    /* Hero tags — more refined pill style */
+    .htag { font-size:.74rem; font-weight:400; letter-spacing:.03em; background:rgba(255,255,255,.06); color:rgba(255,255,255,.65); border:1px solid rgba(255,255,255,.1); border-radius:100px; padding:4px 13px; }
+
+    /* Strip — refined divider */
+    .sc { padding:26px 16px; }
+    .sc-txt { font-size:.78rem; color:rgba(255,255,255,.55); line-height:1.45; font-weight:300; }
+
+    /* Section subtitle */
+    .sub { font-size:1.05rem; color:var(--tmute); max-width:600px; line-height:1.8; margin-bottom:44px; font-weight:300; }
+
+    /* Case cards — softer shadow, more breathing room */
+    #cases [style*="border-radius:14px"] { box-shadow:0 2px 8px rgba(11,29,17,.05),0 8px 32px rgba(11,29,17,.07) !important; }
+
+    /* Before/After section label headers */
+    #cases [style*="border-radius:8px 8px 0 0"] { letter-spacing:.12em; }
+
+    /* Impact tile metric labels */
+    #cases [style*="font-size:.72rem;color:rgba(255,255,255,.5)"] { font-weight:300; letter-spacing:.02em; }
+
+    /* Lifecycle dot numbers */
+    .lcs-dot { font-size:.88rem; font-weight:700; letter-spacing:.02em; }
+
+    /* Rec section */
+    .rec-txt { font-size:.9rem; color:rgba(255,255,255,.78); line-height:1.85; font-weight:300; }
+    .rec-nm { font-size:.95rem; font-weight:600; color:#fff; letter-spacing:.01em; }
+    .rec-rl { font-size:.8rem; color:rgba(255,255,255,.55); margin-top:3px; font-weight:300; }
+    .rec-dt { font-size:.68rem; color:var(--gold); margin-top:3px; font-weight:400; letter-spacing:.02em; }
+
+    /* Expertise metric tiles */
+    .expertise-metrics > div { border:1px solid rgba(255,255,255,.07); }
+    .expertise-metrics [style*="font-size:.75rem"] { font-weight:300; letter-spacing:.01em; }
+
+    /* Contact section heading */
+    .ct-h { font-family:'Cormorant Garamond',serif; }
+    .ct-h em { font-style:italic; color:var(--glight); }
+
+    /* Nav link spacing */
+    .nav-links a { letter-spacing:.02em; }
+
+    /* Pill — hero badge */
+    .pill { backdrop-filter:blur(8px); }
+
+
+  /* ─── PRINT STYLES ─── */
+  @media print {
+    @page {
+      size: A4;
+      margin: 0;
+    }
+
+    /* Force all colours and backgrounds to print exactly */
+    * {
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+      color-adjust: exact !important;
+    }
+
+    /* Hide nav and non-essential UI */
+    nav, .nav-cta, .nav-links { display: none !important; }
+
+    /* Remove scroll behaviour */
+    html, body { overflow: visible !important; }
+
+    /* Sections: avoid breaking mid-element where possible */
+    section { break-inside: avoid-page; }
+
+    /* Hero: always starts on page 1 */
+    #hero { break-before: avoid; }
+
+    /* Each major section starts on a new page */
+    #about  { break-before: page; }
+    #pl     { break-before: page; }
+    #cases  { break-before: page; }
+    #rec    { break-before: page; }
+    #contact { break-before: avoid; }
+
+    /* Individual case cards don't break mid-card */
+    .case-card { break-inside: avoid; }
+
+    /* Recommendation cards don't break mid-card */
+    .rec-card { break-inside: avoid; }
+
+    /* Strip padding for print */
+    .wrap { padding-left: 32px !important; padding-right: 32px !important; }
+
+    /* Hero layout — force 2-column grid with photo */
+    .hero-in {
+      display: grid !important;
+      grid-template-columns: 1fr 250px !important;
+      gap: 48px !important;
+      align-items: center !important;
+    }
+
+    /* Force photo visible and correctly sized */
+    .hero-photo {
+      display: flex !important;
+      width: 236px !important;
+      height: 285px !important;
+      background: none !important;
+      border: none !important;
+      padding: 0 !important;
+      overflow: visible !important;
+      align-items: center !important;
+      justify-content: center !important;
+    }
+
+    /* Ensure the photo inner container and image render */
+    .hero-photo div { display: block !important; }
+    .hero-photo img {
+      width: 100% !important;
+      height: 100% !important;
+      object-fit: cover !important;
+      object-position: center top !important;
+      border-radius: 20px !important;
+      display: block !important;
+    }
+
+    /* Reduce section padding slightly for print */
+    section { padding-top: 48px !important; padding-bottom: 48px !important; }
+    #hero { padding: 0 !important; }
+
+    /* Hide scroll-only decorations */
+    .hero-bg::before { display: none !important; }
+  }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-brand" href="#hero">
+    <div class="nav-mono">JS</div>
+    <span class="nav-name">Jyothi Shah</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#pl">Expertise</a></li>
+    <li><a href="#cases">Projects</a></li>
+    <li><a href="#rec">Recommendations</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a class="nav-cta" href="mailto:jyothishah300@gmail.com">Get in Touch</a>
+</nav>
+
+<main>
+
+<!-- ══ 01 HERO ══ -->
+<section id="hero">
+  <div class="hero-bg">
+    <div class="hero-in">
+      <div>
+        <div class="pill">
+          <div class="pill-dot"></div>
+          <span>Strategy &amp; Business Growth · Dubai, UAE</span>
+        </div>
+        <h1 class="hero-h">
+          Building Revenue.<br/>
+          Protecting Margins.<br/>
+          <em>Growing Partnerships.</em>
+        </h1>
+        <p class="hero-desc">7+ years leading commercial strategy, private label portfolios, and key account growth across international B2B markets.</p>
+        <div class="hero-tags">
+          <span class="htag">Commercial Strategy</span>
+          <span class="htag">Business Development</span>
+          <span class="htag">Key Account Management</span>
+          <span class="htag">Private Label</span>
+          <span class="htag">Revenue Growth</span>
+          <span class="htag">Pricing &amp; Profitability</span>
+          <span class="htag">International B2B</span>
+          <span class="htag">P&amp;L Management</span>
+        </div>
+        <div class="hero-meta">
+          <div class="hmeta">
+            <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Dubai, UAE - open to GCC
+          </div>
+          <div class="hmeta">
+            <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            jyothishah300@gmail.com
+          </div>
+          <div class="hmeta">
+            <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12 19.79 19.79 0 0 1 1.1 3.4 2 2 0 0 1 3.07 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 15.92z"/></svg>
+            +971 50 610 9669
+          </div>
+          <a class="hmeta" href="https://www.linkedin.com/in/jyothi-shah" target="_blank" rel="noopener" style="text-decoration:none;color:rgba(255,255,255,.45);">
+            <svg width="13" height="13" fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            linkedin.com/in/jyothi-shah
+          </a>
+        </div>
+      </div>
+      <div>
+        <div class="hero-photo" style="background:none;border:none;padding:0;overflow:visible;display:flex;align-items:center;justify-content:center;">
+          <div style="position:relative;display:inline-block;">
+            <div style="width:236px;height:285px;border-radius:20px;overflow:hidden;box-shadow:0 16px 48px rgba(0,0,0,.55),0 4px 12px rgba(0,0,0,.3);position:relative;">
+              <img src="data:image/jpeg;base64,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" alt="Jyothi Shah" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block;" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="strip">
+    <div class="strip-in">
+      <div class="sc"><div class="sc-num"><b>$18M</b></div><div class="sc-txt">International portfolio - North America &amp; APAC</div></div>
+      <div class="sc"><div class="sc-num"><b>$8.5M+</b></div><div class="sc-txt">Incremental revenue delivered</div></div>
+      <div class="sc"><div class="sc-num"><b>90%</b></div><div class="sc-txt">Customer retention rate</div></div>
+      <div class="sc"><div class="sc-num"><b>7+</b></div><div class="sc-txt">Years international B2B leadership</div></div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ══ ABOUT ══ -->
+<section id="about" style="background:var(--white); padding:76px 0;">
+  <div class="wrap">
+    <span class="lbl">Introduction</span>
+    <h2 class="st">About Me</h2>
+    <div class="rule"></div>
+    <div style="display:grid;grid-template-columns:1fr 340px;gap:56px;align-items:start;">
+
+      <!-- Text -->
+      <div style="font-size:1.05rem; color:var(--tmid); line-height:2;">
+        <p style="margin-bottom:18px;">I started at Jayanti Herbs &amp; Spice as a sales support fresher. A senior leader gave me real exposure early - customer meetings, commercial decisions, the kind of front-row seat most people wait years for. I didn't waste it. An MBA, a stint at Euromonitor International, and a call from Jayanti later - this time offering Dubai - I made the move.</p>
+        <p>I speak English, Hindi, Gujarati, Tamil, and Malayalam. I'm looking for what's next - roles in commercial strategy, business development, or strategic account management where the thinking is valued and the stakes are real.</p>
+      </div>
+
+      <!-- Education -->
+      <div>
+        <div style="font-size:.72rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--green);margin-bottom:18px;">Education</div>
+        <div style="display:flex;flex-direction:column;gap:14px;">
+          <div style="border:1px solid var(--border);border-radius:12px;padding:18px 20px;background:var(--bg);position:relative;overflow:hidden;">
+            <div style="position:absolute;top:0;left:0;bottom:0;width:3px;background:var(--gold);border-radius:3px 0 0 3px;"></div>
+            <div style="font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--green);margin-bottom:4px;">MBA</div>
+            <div style="font-size:.97rem;font-weight:600;color:var(--dark);line-height:1.3;margin-bottom:3px;">Great Lakes Institute of Management</div>
+            <div style="font-size:.82rem;color:var(--tmute);">Gurgaon, India</div>
+          </div>
+          <div style="border:1px solid var(--border);border-radius:12px;padding:18px 20px;background:var(--bg);position:relative;overflow:hidden;">
+            <div style="position:absolute;top:0;left:0;bottom:0;width:3px;background:var(--gold);border-radius:3px 0 0 3px;"></div>
+            <div style="font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--green);margin-bottom:4px;">B.Com (Hons)</div>
+            <div style="font-size:.97rem;font-weight:600;color:var(--dark);line-height:1.3;margin-bottom:3px;">Shri Ram College of Commerce</div>
+            <div style="font-size:.82rem;color:var(--tmute);">University of Delhi, India</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ 05 EXPERTISE ══ -->
+<section id="pl">
+  <div class="wrap">
+    <span class="lbl">Commercial Expertise</span>
+    <h2 class="st">Strategic Account Management - End to End</h2>
+    <p class="sub">I operate at the intersection of commercial strategy and execution - where pricing, customer relationships, and operational delivery all connect.</p>
+    <div class="rule"></div>
+
+    <!-- 4 specific metrics (different from hero strip) -->
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:40px;" class="expertise-metrics">
+      <div style="background:var(--bottle);border-radius:12px;padding:22px 20px;text-align:center;">
+        <div style="font-size:2rem;font-weight:700;color:var(--gold);letter-spacing:-.03em;font-family:'DM Sans',sans-serif;">$5M</div>
+        <div style="font-size:.82rem;color:rgba(255,255,255,.72);margin-top:8px;line-height:1.5;">New business won through competitive tenders</div>
+      </div>
+      <div style="background:var(--bottle);border-radius:12px;padding:22px 20px;text-align:center;">
+        <div style="font-size:2rem;font-weight:700;color:var(--gold);letter-spacing:-.03em;font-family:'DM Sans',sans-serif;">$3.5M</div>
+        <div style="font-size:.82rem;color:rgba(255,255,255,.72);margin-top:8px;line-height:1.5;">Category expansion from proactive account development</div>
+      </div>
+      <div style="background:var(--bottle);border-radius:12px;padding:22px 20px;text-align:center;">
+        <div style="font-size:2rem;font-weight:700;color:var(--gold);letter-spacing:-.03em;font-family:'DM Sans',sans-serif;">11</div>
+        <div style="font-size:.82rem;color:rgba(255,255,255,.72);margin-top:8px;line-height:1.5;">New SKUs taken from concept to commercial launch</div>
+      </div>
+      <div style="background:var(--bottle);border-radius:12px;padding:22px 20px;text-align:center;">
+        <div style="font-size:2rem;font-weight:700;color:var(--gold);letter-spacing:-.03em;font-family:'DM Sans',sans-serif;">+5%</div>
+        <div style="font-size:.82rem;color:rgba(255,255,255,.72);margin-top:8px;line-height:1.5;">Portfolio profitability through pricing and sourcing strategy</div>
+      </div>
+    </div>
+
+    <!-- Lifecycle -->
+    <div class="lc-wrap">
+      <div class="lc-title">The Strategic Account Lifecycle - How I Manage It</div>
+      <div class="lc-steps">
+        <div class="lcs hl"><div class="lcs-dot">01</div><div class="lcs-l">Customer Enquiry &amp; Brief</div></div>
+        <div class="lcs hl"><div class="lcs-dot">02</div><div class="lcs-l">Specification &amp; New Product Development Assessment</div></div>
+        <div class="lcs hl"><div class="lcs-dot">03</div><div class="lcs-l">Costing &amp; Margin Analysis</div></div>
+        <div class="lcs hl"><div class="lcs-dot">04</div><div class="lcs-l">Commercial Offer Construction</div></div>
+        <div class="lcs hl"><div class="lcs-dot">05</div><div class="lcs-l">Submission, Sampling &amp; Negotiation</div></div>
+        <div class="lcs hl"><div class="lcs-dot">06</div><div class="lcs-l">Business Award &amp; Execution</div></div>
+        <div class="lcs hl"><div class="lcs-dot">07</div><div class="lcs-l">Account Review, Renewal &amp; Growth Planning</div></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══ 07 CASES ══ -->
+<section id="cases" style="background:var(--bgalt);padding:76px 0;">
+  <div class="wrap">
+    <span class="lbl">Selected Work</span>
+    <h2 class="st">Key Projects</h2>
+    <p class="sub">The situations that required the most - and delivered the most.</p>
+    <div class="rule"></div>
+
+    <!-- CASE 01 -->
+    <div style="background:var(--white);border:1px solid var(--border);border-radius:14px;overflow:hidden;box-shadow:var(--sh);margin-bottom:32px;">
+      <div style="padding:28px 32px;border-bottom:1px solid var(--border);">
+        <span style="font-size:.64rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);">Portfolio Leadership</span>
+        <h3 style="font-family:'DM Sans',sans-serif;font-size:1.35rem;font-weight:700;letter-spacing:-.02em;color:var(--dark);margin-top:8px;line-height:1.4;">Turned Around an <span style="color:var(--gold)">$18M</span> Portfolio</h3>
+        <p style="font-size:.97rem;color:var(--tmute);margin-top:10px;line-height:1.8;">A portfolio plateaued - neither growing nor protecting margin. Global commodity shifts, unreviewed pricing, and loss-making SKUs all needed fixing at once.</p>
+      </div>
+
+      <!-- Before / After -->
+      <div style="padding:24px 32px;border-bottom:1px solid var(--border);">
+        <!-- Column headers -->
+        <div style="display:grid;grid-template-columns:1fr 40px 1fr;margin-bottom:10px;">
+          <div style="background:var(--bgalt);border:1px solid var(--border);border-radius:8px 8px 0 0;padding:9px 16px;font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--tmute);text-align:center;">Before</div>
+          <div></div>
+          <div style="background:var(--bottle);border:1px solid var(--bottle);border-radius:8px 8px 0 0;padding:9px 16px;font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.65);text-align:center;">After</div>
+        </div>
+        <!-- Row 1 -->
+        <div style="display:grid;grid-template-columns:1fr 40px 1fr;margin-bottom:6px;align-items:stretch;">
+          <div style="border:1px solid var(--border);border-top:none;border-radius:0;padding:14px 16px;display:flex;align-items:flex-start;gap:10px;background:var(--white);">
+            <div style="width:18px;height:18px;border-radius:50%;background:#fceaea;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;"><svg width="9" height="9" fill="none" stroke="#a32d2d" stroke-width="2.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></div>
+            <span style="font-size:.97rem;color:var(--tmid);line-height:1.6;">Margins declining, pricing outdated</span>
+          </div>
+          <div style="display:flex;align-items:center;justify-content:center;">
+            <svg width="16" height="16" fill="none" stroke="var(--green)" stroke-width="2" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+          </div>
+          <div style="border:1px solid rgba(64,145,108,.25);border-top:none;border-radius:0;padding:14px 16px;display:flex;align-items:flex-start;gap:10px;background:rgba(64,145,108,.03);">
+            <div style="width:18px;height:18px;border-radius:50%;background:rgba(201,160,39,.15);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;"><svg width="9" height="9" fill="none" stroke="#c9a027" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <span style="font-size:.97rem;color:var(--tmid);line-height:1.6;">Pricing reviewed and margins stabilised through regular account reviews</span>
+          </div>
+        </div>
+        <!-- Row 2 -->
+        <div style="display:grid;grid-template-columns:1fr 40px 1fr;margin-bottom:6px;align-items:stretch;">
+          <div style="border:1px solid var(--border);border-top:none;padding:14px 16px;display:flex;align-items:flex-start;gap:10px;background:var(--white);">
+            <div style="width:18px;height:18px;border-radius:50%;background:#fceaea;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;"><svg width="9" height="9" fill="none" stroke="#a32d2d" stroke-width="2.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></div>
+            <span style="font-size:.97rem;color:var(--tmid);line-height:1.6;">Loss-making and low-margin SKUs</span>
+          </div>
+          <div style="display:flex;align-items:center;justify-content:center;">
+            <svg width="16" height="16" fill="none" stroke="var(--green)" stroke-width="2" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+          </div>
+          <div style="border:1px solid rgba(64,145,108,.25);border-top:none;padding:14px 16px;display:flex;align-items:flex-start;gap:10px;background:rgba(64,145,108,.03);">
+            <div style="width:18px;height:18px;border-radius:50%;background:rgba(201,160,39,.15);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;"><svg width="9" height="9" fill="none" stroke="#c9a027" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <span style="font-size:.97rem;color:var(--tmid);line-height:1.6;">SKUs restructured through sourcing review and blend optimisation</span>
+          </div>
+        </div>
+        <!-- Row 3 -->
+        <div style="display:grid;grid-template-columns:1fr 40px 1fr;align-items:stretch;">
+          <div style="border:1px solid var(--border);border-top:none;border-radius:0 0 0 8px;padding:14px 16px;display:flex;align-items:flex-start;gap:10px;background:var(--white);">
+            <div style="width:18px;height:18px;border-radius:50%;background:#fceaea;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;"><svg width="9" height="9" fill="none" stroke="#a32d2d" stroke-width="2.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></div>
+            <span style="font-size:.97rem;color:var(--tmid);line-height:1.6;">Single-origin sourcing, no cost flexibility</span>
+          </div>
+          <div style="display:flex;align-items:center;justify-content:center;">
+            <svg width="16" height="16" fill="none" stroke="var(--green)" stroke-width="2" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+          </div>
+          <div style="border:1px solid rgba(64,145,108,.25);border-top:none;border-radius:0 0 8px 0;padding:14px 16px;display:flex;align-items:flex-start;gap:10px;background:rgba(64,145,108,.03);">
+            <div style="width:18px;height:18px;border-radius:50%;background:rgba(201,160,39,.15);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;"><svg width="9" height="9" fill="none" stroke="#c9a027" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <span style="font-size:.97rem;color:var(--tmid);line-height:1.6;">Dual-origin model - India (spices) and Turkey (herbs)</span>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Impact -->
+      <div style="padding:24px 32px;background:var(--bottle);">
+        <div style="font-size:.66rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:16px;">Impact</div>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;">
+          <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:14px 22px;text-align:center;"><div style="font-size:1.55rem;font-weight:700;color:var(--gold);letter-spacing:-.02em;">$18M</div><div style="font-size:.8rem;color:rgba(255,255,255,.72);margin-top:4px;">Portfolio managed</div></div>
+          <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:14px 22px;text-align:center;"><div style="font-size:1.55rem;font-weight:700;color:var(--gold);letter-spacing:-.02em;">90%</div><div style="font-size:.8rem;color:rgba(255,255,255,.72);margin-top:4px;">Customer retention</div></div>
+          <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:14px 22px;text-align:center;"><div style="font-size:1.55rem;font-weight:700;color:var(--gold);letter-spacing:-.02em;">+5%</div><div style="font-size:.8rem;color:rgba(255,255,255,.72);margin-top:4px;">Profitability improvement</div></div>
+          <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:14px 22px;text-align:center;"><div style="font-size:1.55rem;font-weight:700;color:var(--gold);letter-spacing:-.02em;">3-4%</div><div style="font-size:.8rem;color:rgba(255,255,255,.72);margin-top:4px;">Sourcing cost reduction</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CASE 02 -->
+    <div style="background:var(--white);border:1px solid var(--border);border-radius:14px;overflow:hidden;box-shadow:var(--sh);margin-bottom:32px;">
+
+      <!-- Header -->
+      <div style="padding:28px 32px;border-bottom:1px solid var(--border);">
+        <span style="font-size:.64rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);">New Business</span>
+        <h3 style="font-family:'DM Sans',sans-serif;font-size:1.35rem;font-weight:700;letter-spacing:-.02em;color:var(--dark);margin-top:8px;line-height:1.4;">Won a <span style="color:var(--gold)">$5M</span> Tender</h3>
+        <p style="font-size:.97rem;color:var(--tmute);margin-top:10px;line-height:1.8;">One of the market's biggest retailers issued a tender. Three weeks to coordinate five departments, submit samples, and price to win - starting with no history, no relationship, and a high bar for entry.</p>
+      </div>
+
+      <!-- Before / After -->
+      <div style="padding:24px 32px;border-bottom:1px solid var(--border);">
+        <!-- Column headers -->
+        <div style="display:grid;grid-template-columns:1fr 40px 1fr;margin-bottom:10px;">
+          <div style="background:var(--bgalt);border:1px solid var(--border);border-radius:8px 8px 0 0;padding:9px 16px;font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--tmute);text-align:center;">Challenge</div>
+          <div></div>
+          <div style="background:var(--bottle);border:1px solid var(--bottle);border-radius:8px 8px 0 0;padding:9px 16px;font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.65);text-align:center;">Outcome</div>
+        </div>
+        <!-- Row 1 -->
+        <div style="display:grid;grid-template-columns:1fr 40px 1fr;margin-bottom:6px;align-items:stretch;">
+          <div style="border:1px solid var(--border);border-top:none;padding:14px 16px;display:flex;align-items:flex-start;gap:10px;background:var(--white);">
+            <div style="width:18px;height:18px;border-radius:50%;background:#fceaea;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;"><svg width="9" height="9" fill="none" stroke="#a32d2d" stroke-width="2.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></div>
+            <span style="font-size:.97rem;color:var(--tmid);line-height:1.6;">No pricing history, no existing relationship</span>
+          </div>
+          <div style="display:flex;align-items:center;justify-content:center;"><svg width="16" height="16" fill="none" stroke="var(--green)" stroke-width="2" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+          <div style="border:1px solid rgba(64,145,108,.25);border-top:none;padding:14px 16px;display:flex;align-items:flex-start;gap:10px;background:rgba(64,145,108,.03);">
+            <div style="width:18px;height:18px;border-radius:50%;background:rgba(201,160,39,.15);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;"><svg width="9" height="9" fill="none" stroke="#c9a027" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <span style="font-size:.97rem;color:var(--tmid);line-height:1.6;">$5M account won and product basket expanded post-award</span>
+          </div>
+        </div>
+        <!-- Row 2 -->
+        <div style="display:grid;grid-template-columns:1fr 40px 1fr;margin-bottom:6px;align-items:stretch;">
+          <div style="border:1px solid var(--border);border-top:none;padding:14px 16px;display:flex;align-items:flex-start;gap:10px;background:var(--white);">
+            <div style="width:18px;height:18px;border-radius:50%;background:#fceaea;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;"><svg width="9" height="9" fill="none" stroke="#a32d2d" stroke-width="2.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></div>
+            <span style="font-size:.97rem;color:var(--tmid);line-height:1.6;">5 departments uncoordinated, 3-week deadline</span>
+          </div>
+          <div style="display:flex;align-items:center;justify-content:center;"><svg width="16" height="16" fill="none" stroke="var(--green)" stroke-width="2" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+          <div style="border:1px solid rgba(64,145,108,.25);border-top:none;padding:14px 16px;display:flex;align-items:flex-start;gap:10px;background:rgba(64,145,108,.03);">
+            <div style="width:18px;height:18px;border-radius:50%;background:rgba(201,160,39,.15);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;"><svg width="9" height="9" fill="none" stroke="#c9a027" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <span style="font-size:.97rem;color:var(--tmid);line-height:1.6;">Full cross-functional delivery completed on time with shared tracker</span>
+          </div>
+        </div>
+        <!-- Row 3 -->
+        <div style="display:grid;grid-template-columns:1fr 40px 1fr;align-items:stretch;">
+          <div style="border:1px solid var(--border);border-top:none;border-radius:0 0 0 8px;padding:14px 16px;display:flex;align-items:flex-start;gap:10px;background:var(--white);">
+            <div style="width:18px;height:18px;border-radius:50%;background:#fceaea;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;"><svg width="9" height="9" fill="none" stroke="#a32d2d" stroke-width="2.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></div>
+            <span style="font-size:.97rem;color:var(--tmid);line-height:1.6;">No price ceiling data - market blind</span>
+          </div>
+          <div style="display:flex;align-items:center;justify-content:center;"><svg width="16" height="16" fill="none" stroke="var(--green)" stroke-width="2" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+          <div style="border:1px solid rgba(64,145,108,.25);border-top:none;border-radius:0 0 8px 0;padding:14px 16px;display:flex;align-items:flex-start;gap:10px;background:rgba(64,145,108,.03);">
+            <div style="width:18px;height:18px;border-radius:50%;background:rgba(201,160,39,.15);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;"><svg width="9" height="9" fill="none" stroke="#c9a027" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <span style="font-size:.97rem;color:var(--tmid);line-height:1.6;">Retail research used to reverse-engineer price ceiling and protect margin</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Approach: 4-step flow -->
+      <div style="padding:24px 32px;border-bottom:1px solid var(--border);background:var(--bg);">
+        <div style="font-size:.66rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--green);margin-bottom:20px;">How It Was Done</div>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative;">
+          <!-- connector line -->
+          <div style="position:absolute;top:22px;left:calc(12.5% + 4px);right:calc(12.5% + 4px);height:2px;background:linear-gradient(90deg,var(--bottle),var(--green));z-index:0;"></div>
+          <!-- Step 1 -->
+          <div style="display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 10px;position:relative;z-index:1;">
+            <div style="width:44px;height:44px;border-radius:50%;background:var(--bottle);color:#fff;font-size:.85rem;font-weight:700;display:flex;align-items:center;justify-content:center;margin-bottom:14px;border:3px solid var(--bg);">1</div>
+            <div style="font-size:.88rem;font-weight:700;color:var(--dark);margin-bottom:6px;line-height:1.3;">Map Dependencies</div>
+            <div style="font-size:.82rem;color:var(--tmute);line-height:1.55;">Procurement, quality, New Product Development, operations & sales each assigned clear deliverable</div>
+          </div>
+          <!-- Step 2 -->
+          <div style="display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 10px;position:relative;z-index:1;">
+            <div style="width:44px;height:44px;border-radius:50%;background:var(--bottle);color:#fff;font-size:.85rem;font-weight:700;display:flex;align-items:center;justify-content:center;margin-bottom:14px;border:3px solid var(--bg);">2</div>
+            <div style="font-size:.88rem;font-weight:700;color:var(--dark);margin-bottom:6px;line-height:1.3;">Build Tracker</div>
+            <div style="font-size:.82rem;color:var(--tmute);line-height:1.55;">Shared tracker flags delays before they compress the timeline</div>
+          </div>
+          <!-- Step 3 -->
+          <div style="display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 10px;position:relative;z-index:1;">
+            <div style="width:44px;height:44px;border-radius:50%;background:var(--bottle);color:#fff;font-size:.85rem;font-weight:700;display:flex;align-items:center;justify-content:center;margin-bottom:14px;border:3px solid var(--bg);">3</div>
+            <div style="font-size:.88rem;font-weight:700;color:var(--dark);margin-bottom:6px;line-height:1.3;">Schedule Samples</div>
+            <div style="font-size:.82rem;color:var(--tmute);line-height:1.55;">Preparation and submission fitted within the 3-week window</div>
+          </div>
+          <!-- Step 4 -->
+          <div style="display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 10px;position:relative;z-index:1;">
+            <div style="width:44px;height:44px;border-radius:50%;background:var(--green);color:#fff;font-size:.85rem;font-weight:700;display:flex;align-items:center;justify-content:center;margin-bottom:14px;border:3px solid var(--bg);">4</div>
+            <div style="font-size:.88rem;font-weight:700;color:var(--dark);margin-bottom:6px;line-height:1.3;">Price to Win</div>
+            <div style="font-size:.82rem;color:var(--tmute);line-height:1.55;">Retail research reverse-engineered price ceiling without sacrificing margin</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Impact -->
+      <div style="padding:24px 32px;background:var(--bottle);">
+        <div style="font-size:.66rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:16px;">Impact</div>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;">
+          <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:14px 22px;text-align:center;"><div style="font-size:1.55rem;font-weight:700;color:var(--gold);letter-spacing:-.02em;">$5M</div><div style="font-size:.8rem;color:rgba(255,255,255,.72);margin-top:4px;">New business won</div></div>
+          <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:14px 22px;text-align:center;"><div style="font-size:1.55rem;font-weight:700;color:var(--gold);letter-spacing:-.02em;">Major</div><div style="font-size:.8rem;color:rgba(255,255,255,.72);margin-top:4px;">Retailer secured</div></div>
+          <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:14px 22px;text-align:center;"><div style="font-size:1.55rem;font-weight:700;color:var(--gold);letter-spacing:-.02em;">3 weeks</div><div style="font-size:.8rem;color:rgba(255,255,255,.72);margin-top:4px;">End-to-end turnaround</div></div>
+          <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:14px 22px;text-align:center;"><div style="font-size:1.55rem;font-weight:700;color:var(--gold);letter-spacing:-.02em;">Expanded</div><div style="font-size:.8rem;color:rgba(255,255,255,.72);margin-top:4px;">Product basket followed</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CASE 03 -->
+    <div style="background:var(--white);border:1px solid var(--border);border-radius:14px;overflow:hidden;box-shadow:var(--sh);margin-bottom:32px;">
+
+      <!-- Header -->
+      <div style="padding:28px 32px;border-bottom:1px solid var(--border);">
+        <span style="font-size:.64rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);">Category Expansion</span>
+        <h3 style="font-family:'DM Sans',sans-serif;font-size:1.35rem;font-weight:700;letter-spacing:-.02em;color:var(--dark);margin-top:8px;line-height:1.4;">Opened a <span style="color:var(--gold)">$3M+</span> Category</h3>
+        <p style="font-size:.97rem;color:var(--tmute);margin-top:10px;line-height:1.8;">An existing customer was moving into certified organic. Jayanti had no organic offering. The question was whether we could build one fast enough to be the supplier they turned to - before anyone else did.</p>
+      </div>
+
+      <!-- Before / After -->
+      <div style="padding:24px 32px;border-bottom:1px solid var(--border);">
+        <div style="display:grid;grid-template-columns:1fr 40px 1fr;margin-bottom:10px;">
+          <div style="background:var(--bgalt);border:1px solid var(--border);border-radius:8px 8px 0 0;padding:9px 16px;font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--tmute);text-align:center;">Challenge</div>
+          <div></div>
+          <div style="background:var(--bottle);border:1px solid var(--bottle);border-radius:8px 8px 0 0;padding:9px 16px;font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.65);text-align:center;">Outcome</div>
+        </div>
+        <!-- Row 1 -->
+        <div style="display:grid;grid-template-columns:1fr 40px 1fr;margin-bottom:6px;align-items:stretch;">
+          <div style="border:1px solid var(--border);border-top:none;padding:14px 16px;display:flex;align-items:flex-start;gap:10px;background:var(--white);">
+            <div style="width:18px;height:18px;border-radius:50%;background:#fceaea;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;"><svg width="9" height="9" fill="none" stroke="#a32d2d" stroke-width="2.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></div>
+            <span style="font-size:.97rem;color:var(--tmid);line-height:1.6;">No organic offering - category completely absent</span>
+          </div>
+          <div style="display:flex;align-items:center;justify-content:center;"><svg width="16" height="16" fill="none" stroke="var(--green)" stroke-width="2" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+          <div style="border:1px solid rgba(64,145,108,.25);border-top:none;padding:14px 16px;display:flex;align-items:flex-start;gap:10px;background:rgba(64,145,108,.03);">
+            <div style="width:18px;height:18px;border-radius:50%;background:rgba(201,160,39,.15);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;"><svg width="9" height="9" fill="none" stroke="#c9a027" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <span style="font-size:.97rem;color:var(--tmid);line-height:1.6;">$3M+ organic category built and signed with the customer</span>
+          </div>
+        </div>
+        <!-- Row 2 -->
+        <div style="display:grid;grid-template-columns:1fr 40px 1fr;margin-bottom:6px;align-items:stretch;">
+          <div style="border:1px solid var(--border);border-top:none;padding:14px 16px;display:flex;align-items:flex-start;gap:10px;background:var(--white);">
+            <div style="width:18px;height:18px;border-radius:50%;background:#fceaea;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;"><svg width="9" height="9" fill="none" stroke="#a32d2d" stroke-width="2.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></div>
+            <span style="font-size:.97rem;color:var(--tmid);line-height:1.6;">No certified organic suppliers in the supply chain</span>
+          </div>
+          <div style="display:flex;align-items:center;justify-content:center;"><svg width="16" height="16" fill="none" stroke="var(--green)" stroke-width="2" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+          <div style="border:1px solid rgba(64,145,108,.25);border-top:none;padding:14px 16px;display:flex;align-items:flex-start;gap:10px;background:rgba(64,145,108,.03);">
+            <div style="width:18px;height:18px;border-radius:50%;background:rgba(201,160,39,.15);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;"><svg width="9" height="9" fill="none" stroke="#c9a027" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <span style="font-size:.97rem;color:var(--tmid);line-height:1.6;">Certified organic supply chain sourced, qualified and established</span>
+          </div>
+        </div>
+        <!-- Row 3 -->
+        <div style="display:grid;grid-template-columns:1fr 40px 1fr;align-items:stretch;">
+          <div style="border:1px solid var(--border);border-top:none;border-radius:0 0 0 8px;padding:14px 16px;display:flex;align-items:flex-start;gap:10px;background:var(--white);">
+            <div style="width:18px;height:18px;border-radius:50%;background:#fceaea;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;"><svg width="9" height="9" fill="none" stroke="#a32d2d" stroke-width="2.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></div>
+            <span style="font-size:.97rem;color:var(--tmid);line-height:1.6;">Customer interest noted, no structured action taken</span>
+          </div>
+          <div style="display:flex;align-items:center;justify-content:center;"><svg width="16" height="16" fill="none" stroke="var(--green)" stroke-width="2" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+          <div style="border:1px solid rgba(64,145,108,.25);border-top:none;border-radius:0 0 8px 0;padding:14px 16px;display:flex;align-items:flex-start;gap:10px;background:rgba(64,145,108,.03);">
+            <div style="width:18px;height:18px;border-radius:50%;background:rgba(201,160,39,.15);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;"><svg width="9" height="9" fill="none" stroke="#c9a027" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <span style="font-size:.97rem;color:var(--tmid);line-height:1.6;">Proactive proposal converted to a signed commercial range</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Approach: 4-step flow -->
+      <div style="padding:24px 32px;border-bottom:1px solid var(--border);background:var(--bg);">
+        <div style="font-size:.66rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--green);margin-bottom:20px;">How It Was Done</div>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative;">
+          <div style="position:absolute;top:22px;left:calc(12.5% + 4px);right:calc(12.5% + 4px);height:2px;background:linear-gradient(90deg,var(--bottle),var(--green));z-index:0;"></div>
+          <div style="display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 10px;position:relative;z-index:1;">
+            <div style="width:44px;height:44px;border-radius:50%;background:var(--bottle);color:#fff;font-size:.85rem;font-weight:700;display:flex;align-items:center;justify-content:center;margin-bottom:14px;border:3px solid var(--bg);">1</div>
+            <div style="font-size:.88rem;font-weight:700;color:var(--dark);margin-bottom:6px;line-height:1.3;">Spot the Signal</div>
+            <div style="font-size:.82rem;color:var(--tmute);line-height:1.55;">Regular customer conversations surfaced the organic opportunity before competitors moved</div>
+          </div>
+          <div style="display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 10px;position:relative;z-index:1;">
+            <div style="width:44px;height:44px;border-radius:50%;background:var(--bottle);color:#fff;font-size:.85rem;font-weight:700;display:flex;align-items:center;justify-content:center;margin-bottom:14px;border:3px solid var(--bg);">2</div>
+            <div style="font-size:.88rem;font-weight:700;color:var(--dark);margin-bottom:6px;line-height:1.3;">Source & Qualify</div>
+            <div style="font-size:.82rem;color:var(--tmute);line-height:1.55;">Procurement engaged to find and qualify certified organic raw material suppliers</div>
+          </div>
+          <div style="display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 10px;position:relative;z-index:1;">
+            <div style="width:44px;height:44px;border-radius:50%;background:var(--bottle);color:#fff;font-size:.85rem;font-weight:700;display:flex;align-items:center;justify-content:center;margin-bottom:14px;border:3px solid var(--bg);">3</div>
+            <div style="font-size:.88rem;font-weight:700;color:var(--dark);margin-bottom:6px;line-height:1.3;">Certify in Parallel</div>
+            <div style="font-size:.82rem;color:var(--tmute);line-height:1.55;">Jayanti's own organic certification run alongside supplier onboarding to cut lead time</div>
+          </div>
+          <div style="display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 10px;position:relative;z-index:1;">
+            <div style="width:44px;height:44px;border-radius:50%;background:var(--green);color:#fff;font-size:.85rem;font-weight:700;display:flex;align-items:center;justify-content:center;margin-bottom:14px;border:3px solid var(--bg);">4</div>
+            <div style="font-size:.88rem;font-weight:700;color:var(--dark);margin-bottom:6px;line-height:1.3;">Close Commercially</div>
+            <div style="font-size:.82rem;color:var(--tmute);line-height:1.55;">Certified offering returned as a commercial proposal - customer interest converted to signed range</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Impact -->
+      <div style="padding:24px 32px;background:var(--bottle);">
+        <div style="font-size:.66rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:16px;">Impact</div>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;">
+          <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:14px 22px;text-align:center;"><div style="font-size:1.55rem;font-weight:700;color:var(--gold);letter-spacing:-.02em;">$3M+</div><div style="font-size:.8rem;color:rgba(255,255,255,.72);margin-top:4px;">New category revenue</div></div>
+          <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:14px 22px;text-align:center;"><div style="font-size:1.55rem;font-weight:700;color:var(--gold);letter-spacing:-.02em;">Organic</div><div style="font-size:.8rem;color:rgba(255,255,255,.72);margin-top:4px;">Range added to portfolio</div></div>
+          <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:14px 22px;text-align:center;"><div style="font-size:1.55rem;font-weight:700;color:var(--gold);letter-spacing:-.02em;">Certified</div><div style="font-size:.8rem;color:rgba(255,255,255,.72);margin-top:4px;">Supply chain established</div></div>
+          <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:14px 22px;text-align:center;"><div style="font-size:1.55rem;font-weight:700;color:var(--gold);letter-spacing:-.02em;">Proactive</div><div style="font-size:.8rem;color:rgba(255,255,255,.72);margin-top:4px;">Ahead of competition</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CASE 04 -->
+    <div style="background:var(--white);border:1px solid var(--border);border-radius:14px;overflow:hidden;box-shadow:var(--sh);margin-bottom:32px;">
+
+      <!-- Header -->
+      <div style="padding:28px 32px;border-bottom:1px solid var(--border);">
+        <span style="font-size:.64rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);">Range Development</span>
+        <h3 style="font-family:'DM Sans',sans-serif;font-size:1.35rem;font-weight:700;letter-spacing:-.02em;color:var(--dark);margin-top:8px;line-height:1.4;">Launched <span style="color:var(--gold)">11 SKUs</span></h3>
+        <p style="font-size:.97rem;color:var(--tmute);margin-top:10px;line-height:1.8;">A customer mentioned they were exploring new products. We went away, did the research, and came back with a fully developed proposal - then managed a 6-9 month cycle of sampling and approvals through to launch.</p>
+      </div>
+
+
+      <!-- Phase Timeline -->
+      <div style="padding:24px 32px;border-bottom:1px solid var(--border);">
+        <div style="font-size:.66rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--green);margin-bottom:20px;">The 6-9 Month Journey</div>
+        <div style="display:flex;flex-direction:column;gap:0;">
+          <!-- Phase bar -->
+          <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:3px;margin-bottom:12px;">
+            <div style="background:var(--bottle);border-radius:4px 0 0 4px;height:6px;"></div>
+            <div style="background:var(--bottle);height:6px;opacity:.8;"></div>
+            <div style="background:var(--bottle);height:6px;opacity:.6;"></div>
+            <div style="background:var(--bottle);height:6px;opacity:.4;"></div>
+            <div style="background:var(--green);border-radius:0 4px 4px 0;height:6px;"></div>
+          </div>
+          <!-- Phase labels -->
+          <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:3px;">
+            <div style="padding:12px 10px;border:1px solid var(--border);border-radius:8px;background:var(--white);">
+              <div style="font-size:.74rem;font-weight:700;color:var(--bottle);margin-bottom:5px;text-transform:uppercase;letter-spacing:.05em;">Signal</div>
+              <div style="font-size:.86rem;color:var(--tmute);line-height:1.55;">Customer mentions interest in new products</div>
+            </div>
+            <div style="padding:12px 10px;border:1px solid var(--border);border-radius:8px;background:var(--white);">
+              <div style="font-size:.74rem;font-weight:700;color:var(--bottle);margin-bottom:5px;text-transform:uppercase;letter-spacing:.05em;">Research</div>
+              <div style="font-size:.86rem;color:var(--tmute);line-height:1.55;">Retail benchmarking, trend analysis, taste preferences mapped</div>
+            </div>
+            <div style="padding:12px 10px;border:1px solid var(--border);border-radius:8px;background:var(--white);">
+              <div style="font-size:.74rem;font-weight:700;color:var(--bottle);margin-bottom:5px;text-transform:uppercase;letter-spacing:.05em;">Develop</div>
+              <div style="font-size:.86rem;color:var(--tmute);line-height:1.55;">New Product Development builds blends, speciality ingredients sourced</div>
+            </div>
+            <div style="padding:12px 10px;border:1px solid var(--border);border-radius:8px;background:var(--white);">
+              <div style="font-size:.74rem;font-weight:700;color:var(--bottle);margin-bottom:5px;text-transform:uppercase;letter-spacing:.05em;">Sample</div>
+              <div style="font-size:.86rem;color:var(--tmute);line-height:1.55;">Multiple rounds: initial samples, feedback loops, re-sampling</div>
+            </div>
+            <div style="padding:12px 10px;border:1px solid rgba(64,145,108,.3);border-radius:8px;background:rgba(64,145,108,.04);">
+              <div style="font-size:.74rem;font-weight:700;color:var(--green);margin-bottom:5px;text-transform:uppercase;letter-spacing:.05em;">Launch</div>
+              <div style="font-size:.86rem;color:var(--tmute);line-height:1.55;">11 SKUs signed off, pricing locked against retail benchmarks</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Impact -->
+      <div style="padding:24px 32px;background:var(--bottle);">
+        <div style="font-size:.66rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:16px;">Impact</div>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;">
+          <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:14px 22px;text-align:center;"><div style="font-size:1.55rem;font-weight:700;color:var(--gold);letter-spacing:-.02em;">11</div><div style="font-size:.8rem;color:rgba(255,255,255,.72);margin-top:4px;">New SKUs launched</div></div>
+          <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:14px 22px;text-align:center;"><div style="font-size:1.55rem;font-weight:700;color:var(--gold);letter-spacing:-.02em;">$500K</div><div style="font-size:.8rem;color:rgba(255,255,255,.72);margin-top:4px;">New range revenue</div></div>
+          <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:14px 22px;text-align:center;"><div style="font-size:1.55rem;font-weight:700;color:var(--gold);letter-spacing:-.02em;">6-9 months</div><div style="font-size:.8rem;color:rgba(255,255,255,.72);margin-top:4px;">End-to-end cycle managed</div></div>
+          <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:14px 22px;text-align:center;"><div style="font-size:1.55rem;font-weight:700;color:var(--gold);letter-spacing:-.02em;">Proactive</div><div style="font-size:.8rem;color:rgba(255,255,255,.72);margin-top:4px;">Proposed before being asked</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CASE 05 -->
+    <div style="background:var(--white);border:1px solid var(--border);border-radius:14px;overflow:hidden;box-shadow:var(--sh);margin-bottom:32px;">
+
+      <!-- Header -->
+      <div style="padding:28px 32px;border-bottom:1px solid var(--border);">
+        <span style="font-size:.64rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);">Risk &amp; Recovery</span>
+        <h3 style="font-family:'DM Sans',sans-serif;font-size:1.35rem;font-weight:700;letter-spacing:-.02em;color:var(--dark);margin-top:8px;line-height:1.4;">Averted a <span style="color:var(--gold)">30%</span> Revenue Drop</h3>
+        <p style="font-size:.97rem;color:var(--tmute);margin-top:10px;line-height:1.8;">A major customer sends rolling forecasts so the factory can plan production. A close read of the data revealed the forecast and actuals were not aligning - a glitch that, left unaddressed, would have wiped 30% of orders and left retail shelves empty.</p>
+      </div>
+
+      <!-- Risk Chain: What Was About to Happen -->
+      <div style="padding:24px 32px;border-bottom:1px solid var(--border);background:#fdf9f9;">
+        <div style="font-size:.66rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:#a32d2d;margin-bottom:16px;">The Risk Chain - If Left Undetected</div>
+        <div style="display:grid;grid-template-columns:1fr 24px 1fr 24px 1fr 24px 1fr;align-items:center;gap:0;">
+          <!-- Step 1 -->
+          <div style="border:1px solid #f5d0d0;border-radius:10px;padding:16px;background:#fff;text-align:center;">
+            <div style="width:36px;height:36px;border-radius:50%;background:#fceaea;display:flex;align-items:center;justify-content:center;margin:0 auto 10px;">
+              <svg width="16" height="16" fill="none" stroke="#a32d2d" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
+            </div>
+            <div style="font-size:.84rem;font-weight:700;color:#a32d2d;margin-bottom:5px;">Forecast Glitch</div>
+            <div style="font-size:.86rem;color:var(--tmute);line-height:1.55;">Inconsistency between forecast and actual order patterns</div>
+          </div>
+          <!-- Arrow -->
+          <div style="display:flex;justify-content:center;"><svg width="14" height="14" fill="none" stroke="#e0b0b0" stroke-width="2" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+          <!-- Step 2 -->
+          <div style="border:1px solid #f5d0d0;border-radius:10px;padding:16px;background:#fff;text-align:center;">
+            <div style="width:36px;height:36px;border-radius:50%;background:#fceaea;display:flex;align-items:center;justify-content:center;margin:0 auto 10px;">
+              <svg width="16" height="16" fill="none" stroke="#a32d2d" stroke-width="2" viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <div style="font-size:.84rem;font-weight:700;color:#a32d2d;margin-bottom:5px;">30% Order Drop</div>
+            <div style="font-size:.86rem;color:var(--tmute);line-height:1.55;">Understated demand flowing through to production planning</div>
+          </div>
+          <!-- Arrow -->
+          <div style="display:flex;justify-content:center;"><svg width="14" height="14" fill="none" stroke="#e0b0b0" stroke-width="2" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+          <!-- Step 3 -->
+          <div style="border:1px solid #f5d0d0;border-radius:10px;padding:16px;background:#fff;text-align:center;">
+            <div style="width:36px;height:36px;border-radius:50%;background:#fceaea;display:flex;align-items:center;justify-content:center;margin:0 auto 10px;">
+              <svg width="16" height="16" fill="none" stroke="#a32d2d" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <div style="font-size:.84rem;font-weight:700;color:#a32d2d;margin-bottom:5px;">Empty Shelves</div>
+            <div style="font-size:.86rem;color:var(--tmute);line-height:1.55;">Stock-outs at the retailer, products missing from shelves</div>
+          </div>
+          <!-- Arrow -->
+          <div style="display:flex;justify-content:center;"><svg width="14" height="14" fill="none" stroke="#e0b0b0" stroke-width="2" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></div>
+          <!-- Step 4 -->
+          <div style="border:1px solid #f5d0d0;border-radius:10px;padding:16px;background:#fff;text-align:center;">
+            <div style="width:36px;height:36px;border-radius:50%;background:#fceaea;display:flex;align-items:center;justify-content:center;margin:0 auto 10px;">
+              <svg width="16" height="16" fill="none" stroke="#a32d2d" stroke-width="2" viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <div style="font-size:.84rem;font-weight:700;color:#a32d2d;margin-bottom:5px;">Revenue Loss</div>
+            <div style="font-size:.86rem;color:var(--tmute);line-height:1.55;">Lost sales for the retailer, lost orders for Jayanti</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Resolution: How It Was Caught and Fixed -->
+      <div style="padding:24px 32px;border-bottom:1px solid var(--border);background:var(--bg);">
+        <div style="font-size:.66rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--green);margin-bottom:20px;">How It Was Resolved</div>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;position:relative;">
+          <div style="position:absolute;top:22px;left:calc(16.5% + 4px);right:calc(16.5% + 4px);height:2px;background:linear-gradient(90deg,var(--bottle),var(--green));z-index:0;"></div>
+          <!-- Step 1 -->
+          <div style="display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 16px;position:relative;z-index:1;">
+            <div style="width:44px;height:44px;border-radius:50%;background:var(--bottle);color:#fff;font-size:.85rem;font-weight:700;display:flex;align-items:center;justify-content:center;margin-bottom:14px;border:3px solid var(--bg);">1</div>
+            <div style="font-size:.82rem;font-weight:700;color:var(--dark);margin-bottom:6px;line-height:1.3;">Spotted the Gap</div>
+            <div style="font-size:.84rem;color:var(--tmute);line-height:1.6;">Cross-referenced incoming forecasts against actual order history - identified a pattern inconsistency that did not add up</div>
+          </div>
+          <!-- Step 2 -->
+          <div style="display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 16px;position:relative;z-index:1;">
+            <div style="width:44px;height:44px;border-radius:50%;background:var(--bottle);color:#fff;font-size:.85rem;font-weight:700;display:flex;align-items:center;justify-content:center;margin-bottom:14px;border:3px solid var(--bg);">2</div>
+            <div style="font-size:.82rem;font-weight:700;color:var(--dark);margin-bottom:6px;line-height:1.3;">Raised It Promptly</div>
+            <div style="font-size:.84rem;color:var(--tmute);line-height:1.6;">Flagged the discrepancy to the customer with clear evidence - before it had any impact on production or supply</div>
+          </div>
+          <!-- Step 3 -->
+          <div style="display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 16px;position:relative;z-index:1;">
+            <div style="width:44px;height:44px;border-radius:50%;background:var(--green);color:#fff;font-size:.85rem;font-weight:700;display:flex;align-items:center;justify-content:center;margin-bottom:14px;border:3px solid var(--bg);">3</div>
+            <div style="font-size:.82rem;font-weight:700;color:var(--dark);margin-bottom:6px;line-height:1.3;">Crisis Averted</div>
+            <div style="font-size:.84rem;color:var(--tmute);line-height:1.6;">Customer corrected the glitch on their end - orders normalised, shelves stayed stocked, no revenue impact on either side</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Impact -->
+      <div style="padding:24px 32px;background:var(--bottle);">
+        <div style="font-size:.66rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:16px;">Impact</div>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;">
+          <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:14px 22px;text-align:center;"><div style="font-size:1.55rem;font-weight:700;color:var(--gold);letter-spacing:-.02em;">30%</div><div style="font-size:.8rem;color:rgba(255,255,255,.72);margin-top:4px;">Order drop prevented</div></div>
+          <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:14px 22px;text-align:center;"><div style="font-size:1.55rem;font-weight:700;color:var(--gold);letter-spacing:-.02em;">Prevented</div><div style="font-size:.8rem;color:rgba(255,255,255,.72);margin-top:4px;">Stock-outs at retail</div></div>
+          <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:14px 22px;text-align:center;"><div style="font-size:1.55rem;font-weight:700;color:var(--gold);letter-spacing:-.02em;">Protected</div><div style="font-size:.8rem;color:rgba(255,255,255,.72);margin-top:4px;">Revenue on Jayanti's side</div></div>
+          <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:14px 22px;text-align:center;"><div style="font-size:1.55rem;font-weight:700;color:var(--gold);letter-spacing:-.02em;">Early</div><div style="font-size:.8rem;color:rgba(255,255,255,.72);margin-top:4px;">Caught before production impact</div></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══ 10 RECOMMENDATION ══ -->
+<section id="rec">
+  <div class="wrap">
+    <span class="lbl lt">Peer Recommendations</span>
+    <h2 class="st lt" style="margin-bottom:8px;">What Colleagues Say</h2>
+    <div style="width:40px;height:3px;background:var(--gold);border-radius:2px;margin-bottom:36px;"></div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px;">
+
+      <!-- Nikhil Philip -->
+      <div class="rec-card" style="max-width:100%;margin:0;">
+        <p style="font-family:'DM Sans',sans-serif;font-size:.95rem;font-style:normal;font-weight:500;color:#fff;line-height:1.6;margin:0 0 14px;padding-left:14px;border-left:3px solid var(--gold);min-height:90px;">"Jyothi's ability to earn customer trust and maintain strong relationships is one of her key strengths."</p>
+        <p class="rec-txt" style="font-size:.82rem;margin-bottom:20px;">She consistently demonstrated professionalism, strong customer focus, and the ability to build effective relationships across diverse customer groups. Her subject matter expertise, attention to detail, and commitment to delivering quality outcomes within timelines make her a dependable and valued professional. I would highly recommend Jyothi and am confident she will be an asset to any organization.</p>
+        <div class="rec-auth">
+          <div class="rec-av" style="background:var(--gmid);">NP</div>
+          <div>
+            <div class="rec-nm">Nikhil Philip</div>
+            <div class="rec-rl">Jayanti Herbs &amp; Spice</div>
+            <div class="rec-dt">LinkedIn Recommendation · June 2026</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Belce Karaman Onarlı -->
+      <div class="rec-card" style="max-width:100%;margin:0;">
+        <p style="font-family:'DM Sans',sans-serif;font-size:.95rem;font-style:normal;font-weight:500;color:#fff;line-height:1.6;margin:0 0 14px;padding-left:14px;border-left:3px solid var(--gold);min-height:90px;">"One of those rare professionals who can dive deep into detail while maintaining a clear view of the overall business objectives."</p>
+        <p class="rec-txt" style="font-size:.82rem;margin-bottom:20px;">Her expertise in Commercial Strategy and Key Account Management, combined with strong organisational skills and commitment to excellence, consistently drove successful outcomes. Highly reliable, proactive, and genuinely invested in the success of those around her.</p>
+        <div class="rec-auth">
+          <div class="rec-av">BK</div>
+          <div>
+            <div class="rec-nm">Belce Karaman Onarlı</div>
+            <div class="rec-rl">Sales Manager, Işık Tarım - Global Sales &amp; Marketing</div>
+            <div class="rec-dt">LinkedIn Recommendation · June 2026</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Rena Azimova -->
+      <div class="rec-card" style="max-width:100%;margin:0;">
+        <p style="font-family:'DM Sans',sans-serif;font-size:.95rem;font-style:normal;font-weight:500;color:#fff;line-height:1.6;margin:0 0 14px;padding-left:14px;border-left:3px solid var(--gold);min-height:90px;">"One of the rare gems who knows the importance of commitment - she will never miss a detail."</p>
+        <p class="rec-txt" style="font-size:.82rem;margin-bottom:20px;">Very professional, dedicated, responsible, and punctual. Her work was always neat and done in good order. Very productive and knows how to follow up and complete any given task in a very short period of time. A good team player with a flexible and easy-going nature.</p>
+        <div class="rec-auth">
+          <div class="rec-av" style="background:var(--green);">RA</div>
+          <div>
+            <div class="rec-nm">Rena Azimova</div>
+            <div class="rec-rl">Administrative &amp; Supply Chain Professional</div>
+            <div class="rec-dt">LinkedIn Recommendation · July 2020</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══ 11 CONTACT ══ -->
+<section id="contact">
+  <div class="wrap">
+    <span class="lbl gd">Available Now</span>
+    <div class="ct-in">
+      <div>
+        <h2 class="ct-h">Let's have<br/><em>the conversation.</em></h2>
+        <p class="ct-b">Exploring senior commercial, strategy, and business development roles across UAE and GCC. If you need someone who can own a revenue number and build lasting customer relationships in FMCG, food ingredients, or B2B distribution - I would welcome a call.</p>
+        <p class="ct-note">Based in Dubai · Open to regional travel · Available for full-time roles and introductory conversations</p>
+      </div>
+      <div class="ct-links">
+        <a class="ct-link" href="mailto:jyothishah300@gmail.com">
+          <div class="ct-ico"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></div>
+          <div class="cl-info"><span class="cl-lbl">Email</span><span class="cl-val">jyothishah300@gmail.com</span></div>
+        </a>
+        <a class="ct-link" href="tel:+971506109669">
+          <div class="ct-ico"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12 19.79 19.79 0 0 1 1.1 3.4 2 2 0 0 1 3.07 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 15.92z"/></svg></div>
+          <div class="cl-info"><span class="cl-lbl">Phone / WhatsApp</span><span class="cl-val">+971 50 610 9669</span></div>
+        </a>
+        <a class="ct-link" href="https://www.linkedin.com/in/jyothi-shah" target="_blank" rel="noopener">
+          <div class="ct-ico"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></div>
+          <div class="cl-info"><span class="cl-lbl">LinkedIn</span><span class="cl-val">linkedin.com/in/jyothi-shah</span></div>
+        </a>
+        <div class="ct-link" style="cursor:default;">
+          <div class="ct-ico"><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div class="cl-info"><span class="cl-lbl">Location</span><span class="cl-val">Dubai, UAE - open to GCC</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  Jyothi Shah <span>·</span> Strategy &amp; Business Development Portfolio <span>·</span> Dubai, UAE <span>·</span> 2025
+</footer>
+
+</body>
+</html>
